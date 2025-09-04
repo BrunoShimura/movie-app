@@ -3,7 +3,9 @@
 // The list of file replacements can be found in `angular.json`.
 
 export const environment = {
-  production: false
+  production: false,
+  api: 'https://api.themoviedb.org/',
+  token: 'eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJiYTM4Njk5MzYyODQzYWY0YjM1MDdiMjc5NGE1ZjAzYiIsIm5iZiI6MTc1NjMwMDcxNi4xNDQsInN1YiI6IjY4YWYwNWFjYTdiNjliNDA4YzM5MDYxMCIsInNjb3BlcyI6WyJhcGlfcmVhZCJdLCJ2ZXJzaW9uIjoxfQ.MuQEXsu1aKNYIJ7XMx2suwiYJHinJJiIkz8kOR6QyHc'
 };
 
 /*
