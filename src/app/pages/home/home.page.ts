@@ -80,7 +80,7 @@ export class HomePage implements AfterViewInit {
             console.log(this.startScrollPoint);
             this.extractColors(img);
         }
-        img.src = `https://image.tmdb.org/t/p/w500/${this.highlightMovie?.poster_path}`
+        img.src = `https://image.tmdb.org/t/p/w500${this.highlightMovie?.poster_path}/netflix`
     }
 
     private extractColors(img: HTMLImageElement) {
